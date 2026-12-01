@@ -1,11 +1,11 @@
 {
   "app": "吉祥选号助手",
-  "version": "1.03",
-  "updated": "2026-12-01 08:26",
-  "note": "数据源、选号区、开奖数据整理汇总区、属性对照表统一外观，标题栏均可缩小/展开",
+  "version": "1.04",
+  "updated": "2026-12-01 10:47",
+  "note": "代码结构重构：页面按模块拆分，功能、接口与界面保持一致",
   "apk": {
-    "gitee": "https://gitee.com/nan3rong/shouquan/raw/master/jx_1.03.apk",
-    "github": "https://ghproxy.net/https://raw.githubusercontent.com/liuxuxiang0126/shouquan/main/jx_1.03.apk",
-    "cnb": "https://cnb.cool/dabuliu/shouquan/-/git/raw/main/jx_1.03.apk"
+    "gitee": "https://gitee.com/nan3rong/shouquan/raw/master/jx_1.04.apk",
+    "github": "https://ghproxy.net/https://raw.githubusercontent.com/liuxuxiang0126/shouquan/main/jx_1.04.apk",
+    "cnb": "https://cnb.cool/dabuliu/shouquan/-/git/raw/main/jx_1.04.apk"
   }
 }
