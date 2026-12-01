@@ -1,7 +1,7 @@
 {
   "app": "吉祥选号助手",
   "version": "1.05",
-  "updated": "2026-12-01 20:27",
+  "updated": "2026-12-01 20:48",
   "note": "默认界面改为收起式；重置全部恢复默认布局；启动恢复上次的选号项与筛选答案",
   "apk": {
     "gitee": "https://gitee.com/nan3rong/shouquan/raw/master/jx_1.05.apk",
