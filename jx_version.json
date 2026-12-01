@@ -1,11 +1,11 @@
 {
   "app": "吉祥选号助手",
-  "version": "1.05",
-  "updated": "2026-12-01 21:22",
-  "note": "默认界面改为收起式；重置全部恢复默认布局；启动恢复上次的选号项与筛选答案；修复七维筛选条件在数据源选项重排后丢失的问题，点击选项即时刷新结果",
+  "version": "1.06",
+  "updated": "2026-12-01 21:53",
+  "note": "筛选条件改按「维度+选项文字」解析，修复数据源重排后条件漂移与丢失导致的漏杀/误杀；维度临时缺失不再清空条件；版本号 1.06",
   "apk": {
-    "gitee": "https://gitee.com/nan3rong/shouquan/raw/master/jx_1.05.apk",
-    "github": "https://ghproxy.net/https://raw.githubusercontent.com/liuxuxiang0126/shouquan/main/jx_1.05.apk",
-    "cnb": "https://cnb.cool/dabuliu/shouquan/-/git/raw/main/jx_1.05.apk"
+    "gitee": "https://gitee.com/nan3rong/shouquan/raw/master/jx_1.06.apk",
+    "github": "https://ghproxy.net/https://raw.githubusercontent.com/liuxuxiang0126/shouquan/main/jx_1.06.apk",
+    "cnb": "https://cnb.cool/dabuliu/shouquan/-/git/raw/main/jx_1.06.apk"
   }
 }
