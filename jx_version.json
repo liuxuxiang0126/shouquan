@@ -1,11 +1,11 @@
 {
   "app": "吉祥选号助手",
-  "version": "1.04",
-  "updated": "2026-12-01 10:47",
-  "note": "代码结构重构：页面按模块拆分，功能、接口与界面保持一致",
+  "version": "1.05",
+  "updated": "2026-12-01 20:08",
+  "note": "默认界面改为收起式；重置全部恢复默认布局；启动恢复上次的选号项与筛选答案",
   "apk": {
-    "gitee": "https://gitee.com/nan3rong/shouquan/raw/master/jx_1.04.apk",
-    "github": "https://ghproxy.net/https://raw.githubusercontent.com/liuxuxiang0126/shouquan/main/jx_1.04.apk",
-    "cnb": "https://cnb.cool/dabuliu/shouquan/-/git/raw/main/jx_1.04.apk"
+    "gitee": "https://gitee.com/nan3rong/shouquan/raw/master/jx_1.05.apk",
+    "github": "https://ghproxy.net/https://raw.githubusercontent.com/liuxuxiang0126/shouquan/main/jx_1.05.apk",
+    "cnb": "https://cnb.cool/dabuliu/shouquan/-/git/raw/main/jx_1.05.apk"
   }
 }
