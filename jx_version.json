@@ -1,11 +1,11 @@
 {
   "app": "吉祥选号助手",
-  "version": "1.06",
-  "updated": "2026-12-01 21:53",
-  "note": "筛选条件改按「维度+选项文字」解析，修复数据源重排后条件漂移与丢失导致的漏杀/误杀；维度临时缺失不再清空条件；版本号 1.06",
+  "version": "1.07",
+  "updated": "2026-12-02 19:35",
+  "note": "【关于】【推荐号码】改为独立整页（标题栏返回、系统返回键可退），修复筛选结果「剩余+已排除≠49」的计数口径；更新弹窗层级抬到整页之上",
   "apk": {
-    "gitee": "https://gitee.com/nan3rong/shouquan/raw/master/jx_1.06.apk",
-    "github": "https://ghproxy.net/https://raw.githubusercontent.com/liuxuxiang0126/shouquan/main/jx_1.06.apk",
-    "cnb": "https://cnb.cool/dabuliu/shouquan/-/git/raw/main/jx_1.06.apk"
+    "gitee": "https://gitee.com/nan3rong/shouquan/raw/master/jx_1.07.apk",
+    "github": "https://ghproxy.net/https://raw.githubusercontent.com/liuxuxiang0126/shouquan/main/jx_1.07.apk",
+    "cnb": "https://cnb.cool/dabuliu/shouquan/-/git/raw/main/jx_1.07.apk"
   }
 }
