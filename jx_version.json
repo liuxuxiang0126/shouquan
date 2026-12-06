@@ -1,11 +1,11 @@
 {
   "app": "吉祥选号助手",
-  "version": "1.11",
-  "updated": "2026-12-07 00:32",
-  "note": "界面显示优化：波色三色整体加深、推荐页对齐修正、全站文字字号整体放大并逐页校正版式；关于页新增收款码展示层",
+  "version": "1.12",
+  "updated": "2026-12-07 00:50",
+  "note": "关于页收款码展示层调整：去掉层内标题文字，只保留收款码与关闭按钮",
   "apk": {
-    "gitee": "https://gitee.com/nan3rong/shouquan/raw/master/jx_1.11.apk",
-    "github": "https://ghproxy.net/https://raw.githubusercontent.com/liuxuxiang0126/shouquan/main/jx_1.11.apk",
-    "cnb": "https://cnb.cool/dabuliu/shouquan/-/git/raw/main/jx_1.11.apk"
+    "gitee": "https://gitee.com/nan3rong/shouquan/raw/master/jx_1.12.apk",
+    "github": "https://ghproxy.net/https://raw.githubusercontent.com/liuxuxiang0126/shouquan/main/jx_1.12.apk",
+    "cnb": "https://cnb.cool/dabuliu/shouquan/-/git/raw/main/jx_1.12.apk"
   }
 }
