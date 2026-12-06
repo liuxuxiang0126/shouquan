@@ -1,11 +1,11 @@
 {
   "app": "吉祥选号助手",
-  "version": "1.08",
-  "updated": "2026-12-06 23:05",
-  "note": "【汇总统计】改为本年度统计并新增热号前10、冷号后10；【推荐号码】改为按最后一期逐项列出剔除依据、被剔除号码与最终推荐号码",
+  "version": "1.09",
+  "updated": "2026-12-06 23:45",
+  "note": "推荐页改用双轨公式生成，结果精简为少量号码；页面只保留期号、开奖号与号码框，去掉全部过程信息",
   "apk": {
-    "gitee": "https://gitee.com/nan3rong/shouquan/raw/master/jx_1.08.apk",
-    "github": "https://ghproxy.net/https://raw.githubusercontent.com/liuxuxiang0126/shouquan/main/jx_1.08.apk",
-    "cnb": "https://cnb.cool/dabuliu/shouquan/-/git/raw/main/jx_1.08.apk"
+    "gitee": "https://gitee.com/nan3rong/shouquan/raw/master/jx_1.09.apk",
+    "github": "https://ghproxy.net/https://raw.githubusercontent.com/liuxuxiang0126/shouquan/main/jx_1.09.apk",
+    "cnb": "https://cnb.cool/dabuliu/shouquan/-/git/raw/main/jx_1.09.apk"
   }
 }
