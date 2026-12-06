@@ -1,11 +1,11 @@
 {
   "app": "吉祥选号助手",
-  "version": "1.07",
-  "updated": "2026-12-02 19:35",
-  "note": "【关于】【推荐号码】改为独立整页（标题栏返回、系统返回键可退），修复筛选结果「剩余+已排除≠49」的计数口径；更新弹窗层级抬到整页之上",
+  "version": "1.08",
+  "updated": "2026-12-06 23:00",
+  "note": "【汇总统计】改为本年度仅特码统计，新增热号前10 / 冷号后10 与完整统计口径；【推荐号码】改为只按最后一期的头数/尾数/波色/五行/生肖剔除，逐项列出剔除依据、被剔除号码与最终推荐号码",
   "apk": {
-    "gitee": "https://gitee.com/nan3rong/shouquan/raw/master/jx_1.07.apk",
-    "github": "https://ghproxy.net/https://raw.githubusercontent.com/liuxuxiang0126/shouquan/main/jx_1.07.apk",
-    "cnb": "https://cnb.cool/dabuliu/shouquan/-/git/raw/main/jx_1.07.apk"
+    "gitee": "https://gitee.com/nan3rong/shouquan/raw/master/jx_1.08.apk",
+    "github": "https://ghproxy.net/https://raw.githubusercontent.com/liuxuxiang0126/shouquan/main/jx_1.08.apk",
+    "cnb": "https://cnb.cool/dabuliu/shouquan/-/git/raw/main/jx_1.08.apk"
   }
 }
