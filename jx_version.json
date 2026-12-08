@@ -1,11 +1,11 @@
 {
   "app": "吉祥选号助手",
-  "version": "1.12",
-  "updated": "2026-12-07 00:50",
-  "note": "关于页收款码展示层调整：去掉层内标题文字，只保留收款码与关闭按钮",
+  "version": "1.13",
+  "updated": "2026-12-08 20:28",
+  "note": "推荐页：主副推荐去重、每行新增复制号码、主推荐改八卦公式；启动自动检测新版本并弹窗",
   "apk": {
-    "gitee": "https://gitee.com/nan3rong/shouquan/raw/master/jx_1.12.apk",
-    "github": "https://ghproxy.net/https://raw.githubusercontent.com/liuxuxiang0126/shouquan/main/jx_1.12.apk",
-    "cnb": "https://cnb.cool/dabuliu/shouquan/-/git/raw/main/jx_1.12.apk"
+    "gitee": "https://gitee.com/nan3rong/shouquan/raw/master/jx_1.13.apk",
+    "github": "https://ghproxy.net/https://raw.githubusercontent.com/liuxuxiang0126/shouquan/main/jx_1.13.apk",
+    "cnb": "https://cnb.cool/dabuliu/shouquan/-/git/raw/main/jx_1.13.apk"
   }
 }
