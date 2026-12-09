@@ -1,11 +1,11 @@
 {
   "app": "吉祥选号助手",
-  "version": "1.13",
-  "updated": "2026-12-08 20:28",
-  "note": "推荐页：主副推荐去重、每行新增复制号码、主推荐改八卦公式；启动自动检测新版本并弹窗",
+  "version": "1.14",
+  "updated": "2026-12-09 19:15",
+  "note": "推荐页号码改为文案换行后整行横向展示；命中率明细限高滚动查看，最多 20 期；开奖直播实时显示开奖号码并同步进开奖历史",
   "apk": {
-    "gitee": "https://gitee.com/nan3rong/shouquan/raw/master/jx_1.13.apk",
-    "github": "https://ghproxy.net/https://raw.githubusercontent.com/liuxuxiang0126/shouquan/main/jx_1.13.apk",
-    "cnb": "https://cnb.cool/dabuliu/shouquan/-/git/raw/main/jx_1.13.apk"
+    "gitee": "https://gitee.com/nan3rong/shouquan/raw/master/jx_1.14.apk",
+    "github": "https://ghproxy.net/https://raw.githubusercontent.com/liuxuxiang0126/shouquan/main/jx_1.14.apk",
+    "cnb": "https://cnb.cool/dabuliu/shouquan/-/git/raw/main/jx_1.14.apk"
   }
 }
